@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+.heroSection{
+  background: linear-gradient(135deg, #0D3D4A 0%, #062129 100%)
+}
+
+@font-face {
+  font-family: font1;
+  src: url(/fonts/Chomsky.woff2);
+}
+@font-face {
+  font-family: font2;
+  src: url(/fonts/F37Stout-BlackCompressed.ttf);
+}
+@font-face {
+  font-family: font3;
+  src: url(/fonts/InstrumentSerif-Regular.ttf);
+}
+@font-face {
+  font-family: font4;
+  src: url(/fonts/Mayonice.ttf);
+}
+@font-face {
+  font-family: font5;
+  src: url(/fonts/NeueMontrealBold.woff2);
+}
+@font-face {
+  font-family: font6;
+  src: url(/fonts/NordMedium.woff2);
+}
+@font-face {
+  font-family: font7;
+  src: url(/fonts/NordRegular.woff2);
+}
+::-webkit-scrollbar{
+  display: none;
+}
+
+body{
+  background-color: black;
+  color: white;
+}
+
+.slide {
+  position: absolute;
+}
