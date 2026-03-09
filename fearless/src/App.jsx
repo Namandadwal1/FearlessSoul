@@ -1,13 +1,14 @@
 import { ScrollTrigger } from "gsap/all";
-import Navbar from "./components/common/Navbar"
-import Hero from "./components/Main/Hero"
-import Home from "./Pages/Home"
+import Navbar from "./components/common/Navbar";
+import Hero from "./components/Main/Hero";
+import Home from "./Pages/Home";
 import gsap from "gsap";
-import Lenis from 'lenis'
+import Lenis from "lenis";
+import { Route, Routes } from "react-router-dom";
 
 gsap.registerPlugin(ScrollTrigger);
 function App() {
-   // Initialize a new Lenis instance for smooth scrolling
+  // Initialize a new Lenis instance for smooth scrolling
   const lenis = new Lenis();
 
   // Synchronize Lenis scrolling with GSAP's ScrollTrigger plugin
@@ -23,10 +24,12 @@ function App() {
   gsap.ticker.lagSmoothing(0);
   return (
     <div>
-      <Navbar/>
-<Home/>
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+      </Routes>
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
